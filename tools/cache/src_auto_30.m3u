@@ -2,10 +2,10 @@
 #EXT-X-TARGETDURATION:11
 #EXT-X-ALLOW-CACHE:NO
 #EXT-X-VERSION:3
-#EXT-X-MEDIA-SEQUENCE:1530639
+#EXT-X-MEDIA-SEQUENCE:1531007
 #EXTINF:10.664,
-xwzh/gb28181_xwzh_1530639.ts?type=hls
+xwzh/gb28181_xwzh_1531007.ts?type=hls
 #EXTINF:10.648,
-xwzh/gb28181_xwzh_1530640.ts?type=hls
+xwzh/gb28181_xwzh_1531008.ts?type=hls
 #EXTINF:10.664,
-xwzh/gb28181_xwzh_1530641.ts?type=hls
+xwzh/gb28181_xwzh_1531009.ts?type=hls
