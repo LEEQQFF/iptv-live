@@ -2,14 +2,14 @@
 ##EXT-X-VERSION:3
 #EXT-X-ALLOW-CACHE:YES
 #EXT-X-TARGETDURATION:6
-#EXT-X-MEDIA-SEQUENCE:19840122
+#EXT-X-MEDIA-SEQUENCE:19840809
 #EXTINF:5, no desc
-live_111_1_19840118.ts?key=txiptv&key2=19840118
+live_111_1_19840805.ts?key=txiptv&key2=19840805
 #EXTINF:5, no desc
-live_111_1_19840119.ts?key=txiptv&key2=19840119
+live_111_1_19840806.ts?key=txiptv&key2=19840806
 #EXTINF:5, no desc
-live_111_1_19840120.ts?key=txiptv&key2=19840120
+live_111_1_19840807.ts?key=txiptv&key2=19840807
 #EXTINF:5, no desc
-live_111_1_19840121.ts?key=txiptv&key2=19840121
+live_111_1_19840808.ts?key=txiptv&key2=19840808
 #EXTINF:5, no desc
-live_111_1_19840122.ts?key=txiptv&key2=19840122
+live_111_1_19840809.ts?key=txiptv&key2=19840809
