@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:16:20+08:00",
+ "updated": "2026-11-30T16:05:00+08:00",
  "mode": "light",
  "repos": [
   "vbskycn/iptv",
@@ -14,7 +14,7 @@
  "fail_samples": [
   {
    "url": "http://116.90.120.151:8000/play/a0ax/index.m3u8",
-   "reason": "ConnectionError",
+   "reason": "ConnectTimeout",
    "from_repo": "iptv-org/iptv"
   },
   {
