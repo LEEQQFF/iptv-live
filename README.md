@@ -88,18 +88,18 @@ python scripts/main.py --no-probe
 
 严格检活口径：逐条真实 HTTP GET，仅 2xx/3xx 且返回 M3U/TS 媒体字节判定存活；本轮线路存活 1333 / 失效 3038，官方源 12 条置顶。排序为官方源 → 存活 → 延迟升序。上述文件由人工维护，不会被 `output/` 下的自动更新流程覆盖；若手工修改后需生效，请同步修改 `channels.json`。
 
-### 公网订阅地址（已压缩到极简短链）
+### 公网订阅地址（通用 M3U 规范）
 
 | 用途 | 订阅地址 | 长度 |
 | --- | --- | --- |
-| **极简短链（推荐）** | `https://leeqqff.github.io/iptv-live/l` | 40 字符 |
-| **规范订阅（.m3u，兼容性最好）** | `https://leeqqff.github.io/iptv-live/l.m3u` | 42 字符 |
+| **规范订阅（推荐，兼容性最好）** | `https://leeqqff.github.io/iptv-live/l.m3u` | 42 字符 |
 | 全量订阅（含失效线路，排查用） | `https://leeqqff.github.io/iptv-live/a.m3u` | 42 字符 |
 | EPG 节目单 | `https://leeqqff.github.io/iptv-live/e.xml` | 42 字符 |
 | **图形化管理台** | `https://leeqqff.github.io/iptv-live/` | 41 字符 |
+| 极简短链（备用，部分播放器需扩展名） | `https://leeqqff.github.io/iptv-live/l` | 40 字符 |
 | 较长备用（raw / CDN） | `https://raw.githubusercontent.com/LEEQQFF/iptv-live/main/iptv-live.m3u` 等 | 网页“展开备用地址”中查看 |
 
-> 主订阅仅含严格检活存活线路（每频道≤5条、规范短名称）。短链无扩展名，兼容 SparkTV / VLC / PotPlayer；若播放器强制要求 `.m3u`，请用规范订阅地址。频道名称已统一规范化（英文/拼音翻译为中文、繁简统一、画质/地区/时长噪声清理），M3U 的 `tvg-name` 使用短名，避免名称过长导致解析失败。
+> 主订阅仅含严格检活存活线路（每频道≤5条、规范短名称）。输出严格遵循通用 M3U：首行仅 `#EXTM3U`，无 `#EXT` 以外的注释与空行，每条 `#EXTINF` 紧跟一行 URL，CRLF 换行，UTF-8 无 BOM；`tvg-id` / `tvg-name` / `tvg-logo` / `group-title` 属性内不含引号与逗号，显示名不含逗号。EPG 地址单独提供，不再写入首行属性（部分解析器会因首行附加参数拒绝解析）。优先使用带 `.m3u` 扩展名的规范地址。
 
 ### 统一全链条（scripts/pipeline.py）
 
@@ -115,16 +115,23 @@ python scripts/main.py --no-probe
 7. **严格检活**：真实 HTTP GET，仅 2xx/3xx 且返回 M3U/TS 媒体字节判存活；3 小时内存活线路不重复测，只补测新增/到期。
 8. **官方源置顶**：官方域名/白名单 → 存活 → 延迟升序。M3U 的 `tvg-name` 用规范短名、超长 `tvg-logo` 省略。
 
-### 订阅地址自动发现 / 监测修正（`scripts/discover.py`）
+### 自动深度检索全链条（`scripts/discover.py` + `scripts/pipeline.py`）
 
-- 从现有源、GitHub 公开仓库搜索、公开网页中收集候选 m3u/m3u8/txt 地址。
-- 解析订阅地址的**更高层级仓库**（owner/repo），读取 README 与仓库树，寻找同仓库内更正确、更多的订阅文件；失效源自动尝试替代路径。
-- 候选地址必须真实抓取并解析出至少 3 条直播线路才启用，最多启用 30 个，防止低质量源拖慢滚动。
-- 结果写入 `config/auto_sources.json`，网页“订阅地址清单”显示巡检时间、候选/有效/启用/修正数量。
+全自动、24 小时运行，链路如下：
+
+1. **深度检索**：从现有源、GitHub 仓库搜索、公开网页收集订阅地址；解析订阅地址所属 GitHub 仓库的 README 与仓库树，并沿 README 中的 GitHub 链接下钻一层，发现更多上游订阅源。
+2. **订阅地址去重**：按规范化键（域名小写、去动态查询参数、去尾斜杠）全局去重，避免同一地址反复抓取。
+3. **源内直播源解析**：真实抓取每个订阅地址，解析出其中的直播源及其原始名称；直连源也纳入同一链路。
+4. **直播源去重**：按 URL 规范化键去重，同一线路多源贡献合并来源列表。
+5. **名称修正**：`scripts/names.py` 把上游原始名翻译/修正为国内规范频道名；源名称使用检索到的原名称或载体文件内的原名称，不再使用 `auto-NN` 编号。
+6. **归类**：央视（CCTV1-17）、央视系列、卫视、34 省级行政区、网络、自定义分组。
+7. **严格检活**：真实 HTTP GET + M3U/TS 媒体字节判定；存活线路缓存复用。
+
+`refresh.yml` 约每小时自动执行一次全量深度检索（`output/last-full.txt` 记录时间），其余轮次轻量巡检；全量检索后立即跑完整流水线并部署 Pages。结果写入 `config/auto_sources.json` 与 `output/discovery.json`，网页显示仓库数、深层仓库数、候选数、源内直播数、有效/启用/修正数。
 
 ### 自动维护（24 小时，每 10 分钟滚动）
 
-- `.github/workflows/refresh.yml`：每 10 分钟执行轻量巡检 → `scripts/pipeline.py` → 刷新 `channels.json`、M3U、CSV、管理台数据 → 部署 Pages。
+- `.github/workflows/refresh.yml`：每 10 分钟执行；约每小时触发一次全量深度检索（其余为轻量巡检）→ `scripts/pipeline.py` → 刷新 `channels.json`、M3U、CSV、管理台数据 → 部署 Pages。
 - `.github/workflows/web-edit.yml`：网页提交修改后，自动合并维护配置 → 全量发现（如触发）→ 重跑全链条 → 写回 GitHub → 部署 Pages → Issue 回执。
 - `.github/workflows/update.yml`：每小时更新官方动态流与 EPG；使用独立并发组 `iptv-epg`，不与 refresh 相互阻塞。
 - 可在 Actions 页手动触发上述 workflow 立即刷新。
@@ -144,6 +151,8 @@ python scripts/main.py --no-probe
 | 7 | 24 小时滚动维护 | `refresh.yml` 每 10 分钟触发（GitHub 高峰可能延迟数分钟）；`update.yml` 每小时更新官方流/EPG |
 
 六个视图：①公网订阅地址 ②订阅地址清单 ③直播源清单 ④来源关系 ⑤归类与分组 ⑥检活结果。
+
+订阅地址清单：表格简洁展示源名称、地址、状态、条目数；支持按名称/地址筛选；拖拽列标题右侧分隔线可自由调整列宽（自动记忆）；点「一键保存清单」导出 UTF-8 BOM 的 CSV，可直接用 Excel 打开。源名称使用检索到的原名称或载体文件内的原名称。
 
 **修改如何生效（自动写回）**：页面顶部“GitHub 自动写回”填入自己的 GitHub Token（`public_repo` 或 `repo` 权限，仅存本机浏览器 `localStorage`），点“保存并验证”显示已连接账号后，所有改名、归类、分组、添加源操作先进入“待提交修改”，点「提交到 GitHub 并自动发布」即由 API 直接创建带 `web-edit` 标签的 Issue；`web-edit.yml` 自动合并配置 → 重跑全链条 → 提交 GitHub → 部署 Pages → Issue 回执并关闭，1–3 分钟生效。未配置 Token 时降级为打开预填 Issue 页，需登录 GitHub 手动点 Submit。
 
