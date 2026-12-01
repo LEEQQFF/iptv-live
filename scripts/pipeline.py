@@ -141,6 +141,23 @@ def fetch_all(cfg: dict) -> tuple[list[dict], dict]:
 
 
 # ---------------------------------------------------------------- 动态源（自动发现 + 网页手添）
+def source_label(e: dict, url: str) -> str:
+    """源名称优先用检索到的原名称 / 载体文件内的原名称，禁止 auto-NN 编号混入。"""
+    for key in ("name", "source_name", "title", "origin_name"):
+        v = str(e.get(key) or "").strip()
+        if v and not re.fullmatch(r"auto-\d+", v):
+            return v[:60]
+    repo = str(e.get("from_repo") or "").strip()
+    f = str(e.get("from_file") or "").strip()
+    if repo and f and not f.lower().endswith(("readme.md", "readme.txt")):
+        return f"{repo}/{f}"[:60]
+    if repo:
+        return repo[:60]
+    p = urlparse(url)
+    leaf = re.sub(r"\.(m3u8?|txt)(?:\?.*)?$", "", Path(p.path).name or "", flags=re.I)
+    return (leaf or p.netloc)[:60]
+
+
 def load_dynamic_sources(cfg: dict) -> list[dict]:
     """把自动发现源与网页手动添加源并入本次流水线输入。"""
     base = cfg["sources"]
@@ -164,12 +181,12 @@ def load_dynamic_sources(cfg: dict) -> list[dict]:
                 if k in seen:
                     continue
                 seen.add(k)
-                label = str(e.get("name") or "").strip()[:60]
-                if e.get("direct") and label:
-                    extra.append({"name": f"auto-{len(extra) + 1:02d}", "type": "manual",
-                                  "entries": [{"name": label, "url": u}]})
+                label = source_label(e, u)
+                if e.get("direct") and str(e.get("name") or "").strip():
+                    extra.append({"name": label, "type": "manual",
+                                  "entries": [{"name": str(e["name"]).strip()[:60], "url": u}]})
                 else:
-                    extra.append({"name": f"auto-{len(extra) + 1:02d}", "urls": [u]})
+                    extra.append({"name": label, "urls": [u]})
         except Exception as e:
             print(f"[动态源] 自动发现配置读取失败：{type(e).__name__}", flush=True)
 
@@ -492,20 +509,19 @@ def export_m3u(groups: list[dict], sources: list[dict]) -> dict:
     epg = "https://leeqqff.github.io/iptv-live/e.xml"
 
     def esc(v):
-        return str(v or "").replace('"', "").replace(",", "，").replace("\n", " ").strip()
+        # EXTINF 属性用双引号包裹、显示名用逗号分隔；两者都必须去除冲突字符。
+        return re.sub(r"[\s\u0000-\u001f]+", " ", str(v or "")).replace('"', "").replace(",", "，").strip()
+
+    def clean_url(u: str) -> str:
+        # URL 必须独占一行、无空白与控制字符，否则严格解析器会中断。
+        return re.sub(r"[\s\u0000-\u001f]+", "", str(u or "")).strip()
 
     def build(alive_only: bool, limit: int) -> tuple[str, int, int]:
-        lines = [
-            f'#EXTM3U x-tvg-url="{epg}" url-tvg="{epg}"',
-            "# 订阅名称：iptv-live 24小时滚动维护频道库",
-            f"# 生成时间：{now_cn()}",
-            "# 链条：多源聚合 -> 去重 -> 央视/卫视/省级/网络归类 -> 严格检活 -> 官方源置顶",
-            f"# 源数量：{len(sources)}；过滤：{'仅存活线路' if alive_only else '全部线路'}",
-            "",
-        ]
+        # 通用 M3U 规范：首行仅 #EXTM3U；不插入非 EXT 注释与空行；
+        # 每条 EXTINF 紧跟一行 URL；CRLF 换行；UTF-8 无 BOM。
+        lines = ["#EXTM3U"]
         chans = streams = 0
         for g in groups:
-            lines.append(f"# ===== {g['name']} =====")
             for c in g["channels"]:
                 ss = [s for s in c["streams"] if s["status"] == "alive"] if alive_only else list(c["streams"])
                 if limit:
@@ -525,22 +541,22 @@ def export_m3u(groups: list[dict], sources: list[dict]) -> dict:
                 logo_url = str(c.get("logo") or "").strip()
                 logo = f' tvg-logo="{esc(logo_url)}"' if logo_url and len(logo_url) <= 120 else ""
                 for s in ss:
-                    u = s["url"].strip()
-                    if not u:
+                    u = clean_url(s["url"])
+                    if not u.startswith(("http://", "https://")):
                         continue
                     lines.append(f'#EXTINF:-1 tvg-id="{tid}" tvg-name="{tname}"{logo}'
                                  f' group-title="{esc(g["name"])}",{name}')
                     lines.append(u)
                     streams += 1
-            lines.append("")
-        return "\n".join(lines) + "\n", chans, streams
+        return "\r\n".join(lines) + "\r\n", chans, streams
 
     primary, pc, ps = build(True, 5)
     full, fc, fs = build(False, 0)
-    (ROOT / "iptv-live.m3u").write_text(primary, encoding="utf-8")
-    (ROOT / "iptv-live-all.m3u").write_text(full, encoding="utf-8")
+    # newline='' 防止 Windows 将 CRLF 二次转义成 CRCRLF
+    (ROOT / "iptv-live.m3u").write_text(primary, encoding="utf-8", newline="")
+    (ROOT / "iptv-live-all.m3u").write_text(full, encoding="utf-8", newline="")
     (ROOT / "output").mkdir(exist_ok=True)
-    (ROOT / "output" / "manual-live.m3u").write_text(primary, encoding="utf-8")
+    (ROOT / "output" / "manual-live.m3u").write_text(primary, encoding="utf-8", newline="")
     return {"primary": {"channels": pc, "streams": ps},
             "full": {"channels": fc, "streams": fs}}
 
@@ -559,8 +575,9 @@ def export_web_data(groups: list[dict], cfg: dict, health: dict, sources: list[d
         try:
             d = json.loads(disc_path.read_text(encoding="utf-8"))
             discovery = {k: d.get(k, []) if isinstance(d.get(k, []), list) else d.get(k, 0)
-                         for k in ("updated", "mode", "repos", "candidates", "validated",
-                                   "valid", "repaired", "fail_samples", "active_sources")}
+                         for k in ("updated", "mode", "repos", "deep_repos", "candidates",
+                                   "stream_candidates", "validated", "valid", "repaired",
+                                   "fail_samples", "active_sources")}
         except Exception:
             pass
 
