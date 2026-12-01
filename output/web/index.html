@@ -66,6 +66,14 @@ details{margin-top:10px}summary{cursor:pointer;color:var(--muted);font-size:12px
 .pending{background:#d2992215;border:1px solid #d2992255;border-radius:8px;padding:9px 12px;margin-bottom:12px;display:none}
 .pending.show{display:block}
 .pending code{color:#e3b341;font-size:11px;word-break:break-all}
+table.resizable{table-layout:fixed}
+table.resizable th{position:relative;user-select:none;overflow:hidden}
+table.resizable th .rs{position:absolute;right:0;top:0;bottom:0;width:7px;cursor:col-resize}
+table.resizable th .rs:hover{background:var(--accent)}
+table.resizable td{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+table.resizable td.addr-cell{font:11px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#79c0ff}
+.sub-ok{background:#3fb95022;color:var(--ok)}
+.sub-bad{background:#f8514922;color:var(--bad)}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media(max-width:900px){.layout,.split{grid-template-columns:1fr}aside{position:static;max-height:180px}}
 </style>
@@ -97,7 +105,7 @@ details{margin-top:10px}summary{cursor:pointer;color:var(--muted);font-size:12px
     <div class="card">
       <h3>公网 M3U 订阅地址（已压缩为极简短链，点右侧按钮复制）</h3>
       <div id="addrList"></div>
-      <div class="note" id="addrNote">极简短链无扩展名，兼容 SparkTV / VLC / PotPlayer；若播放器强制要求 .m3u，请使用“规范订阅”。主订阅仅含严格检活存活线路（每频道≤5条、规范短名称）。</div>
+      <div class="note" id="addrNote">主订阅已按通用 M3U 规范输出：首行仅 #EXTM3U、每条 EXTINF 紧跟一行 URL、CRLF 换行、UTF-8 无 BOM；推荐带 .m3u 扩展名的规范地址，无扩展名短链仅作备用。</div>
       <details>
         <summary>展开较长备用地址（CDN / raw / 管理台）</summary>
         <div id="backupAddr" style="margin-top:10px"></div>
@@ -130,8 +138,15 @@ details{margin-top:10px}summary{cursor:pointer;color:var(--muted);font-size:12px
       </div>
     </div>
     <div class="card">
-      <h3>订阅地址清单（共 <span id="subCount"></span> 个源）</h3>
-      <table><thead><tr><th>源名称</th><th>地址</th><th>状态</th><th>条目数</th></tr></thead><tbody id="subBody"></tbody></table>
+      <div class="toolbar" style="justify-content:space-between">
+        <h3 style="margin:0">订阅地址清单（共 <span id="subCount"></span> 个源）</h3>
+        <div style="display:flex;gap:8px;align-items:center">
+          <input id="subSearch" placeholder="筛选源名称 / 地址" style="max-width:200px">
+          <button class="ghost" id="saveSubsBtn">一键保存清单</button>
+        </div>
+      </div>
+      <div class="note" style="margin-bottom:8px">拖拽列标题右侧分隔线可自由调整列宽；源名称使用检索到的原名称或载体文件中的原名称。</div>
+      <table id="subTable" class="resizable"><colgroup><col style="width:28%"><col style="width:52%"><col style="width:12%"><col style="width:8%"></colgroup><thead><tr><th>源名称</th><th>地址</th><th>状态</th><th>条目数</th></tr></thead><tbody id="subBody"></tbody></table>
     </div>
   </div>
 
@@ -278,6 +293,8 @@ function init(){
   document.getElementById('autoBtn').onclick=autoDiscover;
   document.getElementById('newGroup').onkeydown=e=>{if(e.key==='Enter')addGroup()};
   document.getElementById('refreshBtn').onclick=forceRefresh;
+  document.getElementById('saveSubsBtn').onclick=saveSubs;
+  document.getElementById('subSearch').oninput=e=>{SUBQ=e.target.value.toLowerCase();renderSubs()};
   document.getElementById('submitBtn').onclick=submitPending;
   document.getElementById('discardBtn').onclick=discardPending;
   document.getElementById('saveTokenBtn').onclick=saveToken;
@@ -415,8 +432,8 @@ function addrRow(r,i){
 }
 function renderAddr(){
   const a=DATA.addresses||{};
-  const short=[['极简短链（推荐）',a.ultra],['规范订阅（.m3u）',a.primary],['全量订阅',a.all],['官方 EPG',a.epg]].filter(r=>r[1]);
-  const backup=[['管理台',a.web],['CDN 备用',a.cdn],['raw 备用',a.raw]].filter(r=>r[1]);
+  const short=[['规范订阅（推荐·.m3u）',a.primary],['全量订阅',a.all],['官方 EPG',a.epg]].filter(r=>r[1]);
+  const backup=[['极简短链（部分播放器需扩展名）',a.ultra],['管理台',a.web],['CDN 备用',a.cdn],['raw 备用',a.raw]].filter(r=>r[1]);
   document.getElementById('addrList').innerHTML=short.map((r,i)=>addrRow(r,'s'+i)).join('');
   document.getElementById('backupAddr').innerHTML=backup.map((r,i)=>addrRow(r,'b'+i)).join('');
 }
@@ -425,18 +442,48 @@ function renderDiscovery(){
   const d=DATA.discovery||{};
   const el=document.getElementById('discoveryText');
   if(!d.updated){el.textContent='尚无巡检记录，下一次滚动维护自动执行';return}
-  el.innerHTML=`上次巡检 ${escapeHtml(d.updated)} ・模式 ${escapeHtml(d.mode||'light')} ・候选 ${d.candidates||0} ・已验 ${d.validated||0} ・有效 ${d.valid||0} ・启用 ${d.active_sources||0} ・修正 ${(d.repaired||[]).length}`+
+  el.innerHTML=`上次巡检 ${escapeHtml(d.updated)} ・模式 ${escapeHtml(d.mode||'light')} ・仓库 ${(d.repos||[]).length} ・深层 ${(d.deep_repos||[]).length} ・候选 ${d.candidates||0} ・源内直播 ${d.stream_candidates||0} ・已验 ${d.validated||0} ・有效 ${d.valid||0} ・启用 ${d.active_sources||0} ・修正 ${(d.repaired||[]).length}`+
     ((d.fail_samples||[]).length?` ・失败样例 ${(d.fail_samples||[]).length}`:'');
 }
+let SUBQ='';
 function renderSubs(){
-  const list=DATA.subscriptions||[];
-  document.getElementById('subCount').textContent=list.length;
+  const all=DATA.subscriptions||[],list=SUBQ?all.filter(s=>(s.name+' '+s.url).toLowerCase().includes(SUBQ)):all;
+  document.getElementById('subCount').textContent=all.length+(SUBQ?'（筛选 '+list.length+'）':'');
   document.getElementById('subBody').innerHTML=list.map(s=>{
-    const cls=(s.status||'').startsWith('ok')?'alive':'dead';
+    const ok=(s.status||'').startsWith('ok');
     const url=s.url||'内置/动态源';
-    return `<tr><td>${escapeHtml(s.name)}</td><td class="url">${escapeHtml(url)}</td><td><span class="pill ${cls}">${escapeHtml(s.status||'-')}</span></td><td>${s.items||0}</td></tr>`;
-  }).join('');
-  renderDiscovery();
+    return `<tr><td title="${escAttr(s.name)}">${escapeHtml(s.name)}</td>`+
+      `<td class="addr-cell" title="${escAttr(url)}">${escapeHtml(url)}</td>`+
+      `<td><span class="pill ${ok?'sub-ok':'sub-bad'}">${escapeHtml(s.status||'-')}</span></td>`+
+      `<td>${s.items||0}</td></tr>`;
+  }).join('')||'<tr><td colspan="4" style="color:var(--muted)">无匹配源</td></tr>';
+  initResize('subTable');renderDiscovery();
+}
+function initResize(id){
+  const tbl=document.getElementById(id);if(!tbl||tbl._rsBound)return;tbl._rsBound=true;
+  tbl.querySelectorAll('th').forEach(th=>{
+    const h=document.createElement('span');h.className='rs';th.appendChild(h);
+    h.onmousedown=e=>{
+      e.preventDefault();e.stopPropagation();
+      const col=tbl.querySelectorAll('colgroup col')[Array.from(th.parentNode.children).indexOf(th)];
+      if(!col)return;
+      const x0=e.clientX,w0=parseFloat(col.style.width)||100;
+      const mv=ev=>{const w=Math.max(50,Math.min(760,w0+ev.clientX-x0));col.style.width=w+'px'};
+      const up=()=>{document.removeEventListener('mousemove',mv);document.removeEventListener('mouseup',up);
+        try{localStorage.setItem('iptv_col_'+id,JSON.stringify(Array.from(tbl.querySelectorAll('colgroup col')).map(c=>c.style.width)))}catch(err){}};
+      document.addEventListener('mousemove',mv);document.addEventListener('mouseup',up);
+    };
+  });
+  try{const w=JSON.parse(localStorage.getItem('iptv_col_'+id)||'null');
+    if(Array.isArray(w))tbl.querySelectorAll('colgroup col').forEach((c,i)=>{if(w[i])c.style.width=w[i]})}catch(e){}
+}
+function saveSubs(){
+  const list=DATA.subscriptions||[];
+  const esc=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';
+  const csv='\ufeff源名称,地址,状态,条目数\n'+list.map(s=>[s.name,s.url||'',s.status||'',s.items||0].map(esc).join(',')).join('\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download='订阅地址清单-'+new Date().toISOString().slice(0,10)+'.csv';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('订阅地址清单已保存为 CSV');
 }
 
 function renderGroups(){
