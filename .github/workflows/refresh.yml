@@ -35,10 +35,18 @@ jobs:
       - name: 安装依赖
         run: pip install -r requirements.txt
 
-      - name: 订阅地址监测 / 上层仓库发现与修正（轻量）
+      - name: 订阅地址深度检索 / 监测修正（约每小时全量一次）
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/discover.py --light
+        run: |
+          NOW=$(date +%s)
+          LAST=$(cat output/last-full.txt 2>/dev/null || echo 0)
+          if [ $((NOW-LAST)) -ge 3300 ]; then
+            echo "执行全量深度检索：仓库树 + README 下钻 + 全网检索 + 源内直播解析"
+            python scripts/discover.py --full && echo "$NOW" > output/last-full.txt
+          else
+            python scripts/discover.py --light
+          fi
 
       - name: 滚动刷新（抓取→聚合→去重→归类→严格检活→官方置顶→导出）
         run: python scripts/pipeline.py
