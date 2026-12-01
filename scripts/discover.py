@@ -69,10 +69,16 @@ def normalize_key(url: str) -> str:
 
 
 def linked_repos(text: str) -> list[str]:
-    """从 README / 页面中递归发现更深层的 GitHub 仓库。"""
+    """从 README / 页面中递归发现更深层的 GitHub 仓库，只保留直播相关仓库。"""
     out = []
     for m in LINKED_REPO_RE.finditer(text or ""):
         name = f"{m.group(1)}/{m.group(2)}"
+        low = name.lower()
+        # README 中大量无关链接（组织页、工具软件等）不应占用深度检索配额
+        if low.startswith(("orgs/", "en/", "settings/", "topics/")):
+            continue
+        if not re.search(r"iptv|live|tv|playlist|m3u|channel|stream|直播", low):
+            continue
         if name not in out:
             out.append(name)
     return out
