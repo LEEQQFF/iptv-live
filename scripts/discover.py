@@ -53,7 +53,29 @@ SEARCH_QUERIES = [
     "iptv china m3u in:name,description,readme",
     "iptv 直播 m3u8 in:name,description,readme",
     "iptv cn playlist in:name,description,readme",
+    "iptv m3u8 中国大陆 订阅 in:readme",
+    "直播源 m3u in:readme,description",
 ]
+
+LINKED_REPO_RE = re.compile(
+    r"(?:https?://)?(?:www\.)?github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)", re.I)
+
+
+def normalize_key(url: str) -> str:
+    """订阅地址去重：忽略动态查询参数、尾斜杠、大小写与协议差异。"""
+    p = urlparse(url or "")
+    path = re.sub(r"/+$", "", p.path) or "/"
+    return f"{p.netloc.lower()}{path}".lower()
+
+
+def linked_repos(text: str) -> list[str]:
+    """从 README / 页面中递归发现更深层的 GitHub 仓库。"""
+    out = []
+    for m in LINKED_REPO_RE.finditer(text or ""):
+        name = f"{m.group(1)}/{m.group(2)}"
+        if name not in out:
+            out.append(name)
+    return out
 
 
 def now_cn() -> str:
@@ -150,8 +172,9 @@ def web_search_urls(limit: int = 30) -> list[dict]:
     return out
 
 
-def crawl_repo(full_name: str, max_files: int = 12) -> list[dict]:
-    """解析订阅地址的更高层级仓库：仓库树 + README + 所有订阅文件。"""
+def crawl_repo(full_name: str, max_files: int = 12) -> tuple[list[dict], list[str]]:
+    """解析订阅地址的更高层级仓库：仓库树 + README + 所有订阅文件；返回深层仓库链接。"""
+    links: list[str] = []
     info = gh_get(f"/repos/{full_name}")
     branch = info.get("default_branch") if isinstance(info, dict) else ""
     branch = branch or "main"
@@ -185,15 +208,19 @@ def crawl_repo(full_name: str, max_files: int = 12) -> list[dict]:
         for u in URL_RE.findall(text):
             u = u.replace("&amp;", "&")
             if u.startswith("http"):
-                out.append({"url": u, "from_repo": full_name, "from_file": path})
+                out.append({"url": u, "from_repo": full_name, "from_file": path,
+                            "origin_name": re.sub(r"^#+\s*", "", (text.splitlines() or [""])[0])[:60]})
+        for lr in linked_repos(text):
+            if lr != full_name and lr not in links:
+                links.append(lr)
         # 订阅文件正文中的线路本身也是可用的直播源候选
         if path.lower().endswith((".m3u", ".m3u8", ".txt")):
-            for it in legacy.parse_m3u(text, full_name)[:80]:
+            for it in legacy.parse_m3u(text, full_name)[:200]:
                 u = it.get("url", "")
-                if u.startswith("http") and legacy.url_key(u) != legacy.url_key(raw):
+                if u.startswith("http") and normalize_key(u) != normalize_key(raw):
                     out.append({"url": u, "from_repo": full_name, "from_file": path,
                                 "direct": True, "name": it.get("raw_name", "")})
-    return out
+    return out, links
 
 
 def validate(url: str) -> dict:
@@ -210,7 +237,10 @@ def validate(url: str) -> dict:
         items = legacy.parse_m3u(text, "probe")
         urls = [i["url"] for i in items if i.get("url", "").startswith("http")]
         if urls:
-            return {"ok": True, "items": len(urls), "reason": "playlist"}
+            # 保留解析出的直播源与原始名称，交给主流程去重、修正、归类、检活
+            return {"ok": True, "items": len(urls), "reason": "playlist",
+                    "streams": [{"url": i["url"], "name": i.get("raw_name", "")}
+                                for i in items if i.get("url", "").startswith("http")][:60]}
         # HLS 主清单 / 单条直播源也作为可用源收录（后续仍会经过严格检活）
         if "#EXTM3U" in text[:2000] or "#EXT-X-" in text[:2000]:
             return {"ok": True, "items": 1, "reason": "hls-direct"}
@@ -240,7 +270,7 @@ def main() -> None:
     full = args.full and not args.light
 
     state = load_state()
-    base_keys = {legacy.url_key(u) for u in seed_urls()}
+    base_keys = {normalize_key(u) for u in seed_urls()}
     repos = list(dict.fromkeys(
         [extract_repo(u) for u in seed_urls()] +
         state.get("repos", []) +
@@ -250,23 +280,35 @@ def main() -> None:
     print(f"[发现] 巡检仓库 {len(repos)} 个（{'全量' if full else '轻量'}）", flush=True)
 
     candidates: dict[str, dict] = {}
-    for repo in repos:
-        for c in crawl_repo(repo, 12 if full else 6):
-            u = c["url"]
-            k = legacy.url_key(u)
+    deep_links: list[str] = []
+
+    def collect(repo: str, max_files: int) -> None:
+        items, links = crawl_repo(repo, max_files)
+        for lr in links:
+            if lr not in deep_links and lr not in repos:
+                deep_links.append(lr)
+        for c in items:
+            k = normalize_key(c["url"])
             if k in base_keys or k in candidates:
                 continue
             candidates[k] = c
+
+    for repo in repos:
+        collect(repo, 12 if full else 6)
+    # 深度检索：沿 README / 页面中的 GitHub 链接下钻一层，发现更多上游订阅源
+    if full:
+        for repo in deep_links[:(12 if full else 4)]:
+            collect(repo, 8)
     if full:
         for c in web_search_urls(30):
-            k = legacy.url_key(c["url"])
+            k = normalize_key(c["url"])
             if k not in base_keys and k not in candidates:
                 candidates[k] = c
-    print(f"[发现] 候选地址 {len(candidates)} 个", flush=True)
+    print(f"[发现] 候选地址 {len(candidates)} 个，深层仓库 {len(deep_links)} 个", flush=True)
 
     # 优先验证“订阅清单”型候选（非单条线路），再验证直播源直链
     ordered = sorted(candidates.values(), key=lambda c: (bool(c.get("direct")), c["url"]))
-    ordered = ordered[:(80 if full else 24)]
+    ordered = ordered[:(100 if full else 24)]
     results: dict[str, dict] = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
         futs = {ex.submit(validate, c["url"]): c for c in ordered}
@@ -277,11 +319,32 @@ def main() -> None:
             except Exception:
                 results[c["url"]] = {"ok": False, "reason": "probe_error"}
 
-    entries = {legacy.url_key(e["url"]): e for e in state.get("entries", [])}
-    added, repaired, fail_samples = [], [], []
+    # 订阅地址内直播源解析 -> 去重 -> 作为直连源进入同一检活链路
+    stream_ordered: list[dict] = []
     for c in ordered:
+        for s in results.get(c["url"], {}).get("streams", []):
+            k = normalize_key(s["url"])
+            if k in base_keys or k in candidates:
+                continue
+            candidates[k] = {"url": s["url"], "direct": True, "name": str(s.get("name") or "")[:60],
+                             "from_repo": c.get("from_repo", ""), "from_file": c.get("from_file", "")}
+            stream_ordered.append(candidates[k])
+    stream_ordered = stream_ordered[:(40 if full else 12)]
+    if stream_ordered:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+            futs = {ex.submit(validate, c["url"]): c for c in stream_ordered}
+            for fut in concurrent.futures.as_completed(futs):
+                c = futs[fut]
+                try:
+                    results[c["url"]] = fut.result()
+                except Exception:
+                    results[c["url"]] = {"ok": False, "reason": "probe_error"}
+
+    entries = {normalize_key(e["url"]): e for e in state.get("entries", [])}
+    added, repaired, fail_samples = [], [], []
+    for c in ordered + stream_ordered:
         v = results.get(c["url"], {"ok": False, "reason": "timeout"})
-        k = legacy.url_key(c["url"])
+        k = normalize_key(c["url"])
         old = entries.get(k)
         if v.get("ok"):
             item = {
@@ -291,7 +354,8 @@ def main() -> None:
                 "from_repo": c.get("from_repo", ""),
                 "from_file": c.get("from_file", ""),
                 "direct": bool(c.get("direct")),
-                "name": c.get("name", ""),
+                "name": str(c.get("name") or c.get("origin_name") or "")[:60],
+                "origin_name": str(c.get("origin_name") or c.get("name") or "")[:60],
                 "last_ok": now_cn(),
                 "fail_count": 0,
             }
@@ -318,7 +382,7 @@ def main() -> None:
     state = {
         "schema": 1,
         "updated": now_cn(),
-        "repos": repos[:40],
+        "repos": (repos + deep_links)[:60],
         "entries": sorted(entries.values(), key=lambda e: (not e.get("enabled"), e.get("url", ""))),
     }
     AUTO.parent.mkdir(parents=True, exist_ok=True)
@@ -328,7 +392,9 @@ def main() -> None:
         "updated": now_cn(),
         "mode": "full" if full else "light",
         "repos": repos,
+        "deep_repos": deep_links[:30],
         "candidates": len(candidates),
+        "stream_candidates": len(stream_ordered),
         "validated": len(results),
         "valid": len(added),
         "repaired": repaired[:20],
@@ -338,7 +404,8 @@ def main() -> None:
     }
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps({"repos": len(repos), "candidates": len(candidates),
+    print(json.dumps({"repos": len(repos), "deep_repos": len(deep_links),
+                      "candidates": len(candidates), "stream_candidates": len(stream_ordered),
                       "valid": len(added), "repaired": len(repaired),
                       "active": report["active_sources"]}, ensure_ascii=False), flush=True)
 
