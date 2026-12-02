@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-02T12:29:42+08:00",
+ "updated": "2026-12-02T14:46:19+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
@@ -1159,6 +1159,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-02T02:23:36+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://110.72.84.64:808/hls/113/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-02T14:46:19+08:00",
    "fail_count": 0
   },
   {
