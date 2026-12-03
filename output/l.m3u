@@ -787,8 +787,6 @@ http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
 http://stream5.jlntv.cn/wq/sd/live.m3u8
 #EXTINF:-1 tvg-id="珲春新闻" tvg-name="珲春新闻" tvg-logo="https://tb.zbds.top/logo/珲春新闻.png" group-title="吉林",珲春新闻
 http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-id="白城新闻综合" tvg-name="白城新闻综合" group-title="吉林",白城新闻综合
-https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 #EXTINF:-1 tvg-id="白山公共" tvg-name="白山公共" tvg-logo="https://tb.zbds.top/logo/白山公共.png" group-title="吉林",白山公共
 http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
 #EXTINF:-1 tvg-id="白山新闻综合" tvg-name="白山新闻综合" group-title="吉林",白山新闻综合
@@ -1455,9 +1453,11 @@ http://r.jdshipin.com/jUx8K
 http://r.jdshipin.com/62WM7
 #EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="台湾",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-#EXTINF:-1 tvg-id="八大电视" tvg-name="八大电视" tvg-logo="https://i.imgur.com/RpGKOQd.jpg" group-title="台湾",八大电视
+#EXTINF:-1 tvg-id="八大电视" tvg-name="八大电视" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="台湾",八大电视
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
-#EXTINF:-1 tvg-id="八大电视" tvg-name="八大电视" tvg-logo="https://i.imgur.com/RpGKOQd.jpg" group-title="台湾",八大电视
+#EXTINF:-1 tvg-id="八大电视" tvg-name="八大电视" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="台湾",八大电视
+https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 tvg-id="八大电视" tvg-name="八大电视" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="台湾",八大电视
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 #EXTINF:-1 tvg-id="台视新闻" tvg-name="台视新闻" tvg-logo="https://live.fanmingming.cn/tv/台视新闻.png" group-title="台湾",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8

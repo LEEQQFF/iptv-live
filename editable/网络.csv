@@ -127,7 +127,7 @@
 网络,IHOT爱都市,IHOT爱都市,2,0,2,0,,ihot爱都市,c9f7c9c3ab
 网络,IHOT爱青春,IHOT爱青春,2,0,2,0,,ihot爱青春,550ffb3a14
 网络,iNews新闻台,iNews新闻台,1,0,1,0,,inews新闻台,90c856208f
-网络,ION,Dubai One,4,1,3,0,http://hwapi.yntv.net/ew265l/848y54.m3u8,ion,1742568b4e
+网络,ION,Dubai One,5,1,4,0,http://hwapi.yntv.net/ew265l/848y54.m3u8,ion,1742568b4e
 网络,ION Plus,ION Plus,1,0,1,0,,ionplus,6a2c5b836f
 网络,IPTV4K,IPTV4K,1,0,1,0,,iptv4k,5e523393f5
 网络,J2,J2,3,0,3,0,,j2,cf67f54430
@@ -766,7 +766,7 @@
 网络,维西电视台,维西电视台,1,0,1,0,,维西,ada37c04f9
 网络,置业,置业 (576p),1,0,1,0,,置业,391635d6ef
 网络,美剧「解说」,美剧「解说」,1,0,1,0,,美剧「解说」,6f0457e6b5
-网络,美国之音,VOA HD,2,1,1,0,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8,美国之音,3d0e59bfee
+网络,美国之音,VoA TV China (1080p),2,1,1,0,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8,美国之音,4ef374a160
 网络,美好生活,美好生活,1,1,0,0,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8,美好生活,2f7777e437
 网络,耀才财经,耀才财经,3,0,3,0,,耀才财经,35c95770a0
 网络,耿马电视台,耿马电视台,1,0,1,0,,耿马,cea1cc072c
