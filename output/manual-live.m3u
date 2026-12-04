@@ -245,7 +245,7 @@ https://outlivecloud-cdn.ysp.cctv.cn/2E113A9F4ECFF18DAC3A45ED4B9296682CA1FD368B3
 https://outlivecloud-cdn.ysp.cctv.cn/ACD4E46DFB1B80E4318F4EEFA621ED5AF2E50354B8D20350E102BECDF81D0E834AB5A754157631CFC24E4DA77433DEF575D6C521934C676AEB2135AF0317993FCF9F3E7214D62A1122EBFBD609814DB782A2857E7D65DE2321C1516EE3C586FF4A7F028E29C62497A8423C9594EBACE7BBBEE9496843D5285E71A1BC07200197A970A5CC166B7113A50FD01EA38946ABBAE8BED7908B49011E3C1E036A276165/2024182003.m3u8?from=player&svrtime=1796163724&pid=600084782&cdn=5401
 #EXTINF:-1 tvg-id="chc动作电影" tvg-name="CHC动作电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC动作电影.png" group-title="央视系列",CHC动作电影
 http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
-#EXTINF:-1 tvg-id="chc电影" tvg-name="CHC高清电影" tvg-logo="https://www.hualigs.cn/image/6153e31869354.jpg" group-title="央视系列",CHC高清电影
+#EXTINF:-1 tvg-id="chc电影" tvg-name="CHC高清电影" tvg-logo="https://livecdn.zbds.org/logo/CHC电影.png" group-title="央视系列",CHC高清电影
 http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-logo="https://www.xn--rgv465a.top/tvlogo/世界地理.png" group-title="央视系列",世界地理
 http://dassby.qqff.top:99/live/世界地理/index.m3u8
@@ -809,7 +809,7 @@ http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
 https://stream2.jlntv.cn/tonghua1/sd/live.m3u8
 #EXTINF:-1 tvg-id="长春综合" tvg-name="长春综合" group-title="吉林",长春综合
 https://stream2.jlntv.cn/jlcc/sd/live.m3u8
-#EXTINF:-1 tvg-id="长白山" tvg-name="长白山电视台" tvg-logo="https://livecdn.zbds.org/logo/长白山电视台.png" group-title="吉林",长白山电视台
+#EXTINF:-1 tvg-id="长白山" tvg-name="长白山电视台" tvg-logo="https://tb.zbds.top/logo/长白山电视台.png" group-title="吉林",长白山电视台
 http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="集安综合" tvg-name="集安综合" group-title="吉林",集安综合
 https://stream2.jlntv.cn/ja/sd/live.m3u8
@@ -1119,14 +1119,14 @@ https://ls.qingting.fm/live/5022100/64k.m3u8
 https://live.zzyxxw.com:2443/live/xwzh.m3u8
 #EXTINF:-1 tvg-id="云霄综合" tvg-name="云霄综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云霄综合.png" group-title="福建",云霄综合
 http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian
+#EXTINF:-1 tvg-id="晋江" tvg-name="晋江电视台" tvg-logo="https://livecdn.zbds.org/logo/晋江电视台.png" group-title="福建",晋江电视台
+http://stream.jinjiang.tv/1/sd/live.m3u8?zfud
 #EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/福州少儿.png" group-title="福建",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-id="福州生活" tvg-name="福州生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/福州生活.png" group-title="福建",福州生活
 http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/福建新闻.png" group-title="福建",福建新闻
 http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8
-#EXTINF:-1 tvg-id="福建晋江电视" tvg-name="福建·晋江电视" group-title="福建",福建·晋江电视
-http://stream.jinjiang.tv/1/sd/live.m3u8
 #EXTINF:-1 tvg-id="福建经济" tvg-name="福建经济" tvg-logo="https://www.xn--rgv465a.top/tvlogo/福建经济.png" group-title="福建",福建经济
 http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8
 #EXTINF:-1 tvg-id="qtv1" tvg-name="QTV-1" tvg-logo="https://www.tvchinese.net/uploads/tv/qdtv1.jpg" group-title="山东",QTV-1
