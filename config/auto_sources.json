@@ -1,17 +1,36 @@
 {
  "schema": 1,
- "updated": "2026-12-06T02:17:37+08:00",
+ "updated": "2026-12-06T03:26:36+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
   "iptv-org/iptv",
   "yuanzl77/IPTV",
+  "Guovin/iptv-api",
+  "YueChan/Live",
+  "suxuang/myIPTV",
+  "imDazui/Tvlist-awesome-m3u-m3u8",
+  "hujingguang/ChinaIPTV",
+  "YanG-1989/m3u",
+  "best-fan/iptv-sources",
+  "ssili126/tv",
+  "bestK/iptv",
   "iptv-org/awesome-iptv",
   "iptv-org/epg",
   "iptv-org/database",
   "iptv-org/api",
   "yuanzl77/IPTV.git",
-  "zhimin-dev/iptv-checker"
+  "zhimin-dev/iptv-checker",
+  "Cigaras/IPTV.bundle",
+  "EvilCult/iptv-m3u-maker",
+  "BellezaEmporium/IPTV_Exception",
+  "best-fan/iptv-sources.svg",
+  "kaige-cai/live",
+  "BurningC4/Chinese-IPTV",
+  "iptv-org/epg.git",
+  "EvilCult/iptv-m3u-maker.git",
+  "EvilCult/iptv-m3u-player",
+  "SoPudge/kodi_iptv_epg"
  ],
  "entries": [
   {
