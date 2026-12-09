@@ -7,14 +7,14 @@
 浙江,之江纪录,之江纪录,3,3,0,3,http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8,之江纪录,6882d52082
 浙江,乐清新闻,乐清新闻,1,0,1,0,,乐清新闻,0bf7f0b306
 浙江,乐清生活,乐清生活,1,0,1,0,,乐清生活,edc713b8a5
-浙江,云和新闻综合,云和新闻综合,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8,云和新闻综合,9ac8edd9d7
+浙江,云和新闻综合,云和新闻综合,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed,云和新闻综合,f6d36fc9db
 浙江,余姚姚江文化,余姚姚江文化,2,2,0,0,https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8,余姚姚江文化,dabf912b16
 浙江,余姚综合,余姚综合,2,2,0,0,https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8,余姚综合,13c9d5b36e
 浙江,余杭未来E,余杭未来E,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed,余杭未来e,dca49a92b4
 浙江,余杭综合,余杭综合,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed,余杭综合,21a7ad5bc9
 浙江,兰溪新闻综合,兰溪新闻综合,5,1,4,0,http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8,兰溪新闻综合,62801e2bb4
 浙江,华数,华数,1,0,1,0,,华数,4c6cf9f85f
-浙江,华数4K,华数4K,2,0,2,0,,华数4k,8b95fbedd9
+浙江,华数4K,华数4K,2,0,2,0,,华数4k,835c1faf4d
 浙江,嘉兴新闻综合,嘉兴新闻综合,3,2,1,0,http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8,嘉兴新闻综合,9268039c36
 浙江,嵊州综合,嵊州综合,1,1,0,0,https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8,嵊州综合,3e4c920d27
 浙江,嵊泗综合,嵊泗综合,4,2,2,0,http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8,嵊泗综合,c04f2e4cee
@@ -23,7 +23,7 @@
 浙江,庆元综合,庆元综合,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?,庆元综合,392d9ba34c
 浙江,开化国家公园,开化国家公园,2,2,0,0,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed,开化国家公园,32177922be
 浙江,开化新闻综合,开化新闻综合,3,1,2,0,http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed,开化新闻综合,11859a54e8
-浙江,文成新闻综合,文成新闻综合,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8,文成新闻综合,d2a46fc2f5
+浙江,文成综合,文成综合,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed,文成综合,d5f51aa009
 浙江,新昌休闲影视,新昌休闲影视,1,1,0,0,https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8,新昌休闲影视,d5f31c48c2
 浙江,新昌新闻综合,新昌新闻综合,4,1,3,0,https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8,新昌新闻综合,45aa7fee36
 浙江,新昌生活,新昌生活,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8,新昌生活,8d092a688b
@@ -79,8 +79,7 @@
 浙江,萧山综合,萧山综合,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8,萧山综合,15ab205406
 浙江,衢江新闻综合,衢江新闻综合,6,1,5,0,http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed,衢江新闻综合,5669ca0edb
 浙江,诸暨新闻综合,诸暨新闻综合,2,2,0,0,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed,诸暨新闻综合,1b5b846240
-浙江,象山新闻综合,象山新闻综合,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8,象山新闻综合,c9cf636002
-浙江,象山综合,象山综合,1,1,0,0,http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39,象山综合,bd70c67510
+浙江,象山综合,象山综合,2,2,0,0,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8,象山综合,bd70c67510
 浙江,青田电视台,青田电视台,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8,青田,55e7c4076e
 浙江,龙泉新闻综合,龙泉新闻综合,1,1,0,0,http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8,龙泉新闻综合,3490ba0238
 浙江,龙游新闻综合,龙游新闻综合,2,2,0,0,http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed,龙游新闻综合,f346b20896
