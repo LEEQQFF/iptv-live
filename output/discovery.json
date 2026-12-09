@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:51:35+08:00",
+ "updated": "2026-12-09T21:11:39+08:00",
  "mode": "full",
  "repos": [
   "vbskycn/iptv",
@@ -67,32 +67,32 @@
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
@@ -102,27 +102,27 @@
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
@@ -137,7 +137,7 @@
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
@@ -157,37 +157,37 @@
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   },
   {
    "url": "http://106.46.114.47:8011/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "reason": "ConnectTimeout",
+   "reason": "ConnectionError",
    "from_repo": "ssili126/tv"
   }
  ],
