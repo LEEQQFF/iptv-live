@@ -6704,6 +6704,15 @@
     <programme start="20261212232730 +0800" stop="20261212235900 +0800" channel="10">
       <title>寰宇视野2026-350</title>
     </programme>
+    <programme start="20261212000000 +0800" stop="20261212080000 +0800" channel="72">
+      <title>此频道未能提供节目表敬请原谅!</title>
+    </programme>
+    <programme start="20261212080000 +0800" stop="20261212160000 +0800" channel="72">
+      <title>此频道未能提供节目表敬请原谅!</title>
+    </programme>
+    <programme start="20261212160000 +0800" stop="20261213000000 +0800" channel="72">
+      <title>此频道未能提供节目表敬请原谅!</title>
+    </programme>
     <programme start="20261212000000 +0800" stop="20261212013900 +0800" channel="41">
       <title>破密</title>
     </programme>
