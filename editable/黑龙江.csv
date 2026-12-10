@@ -1,9 +1,10 @@
 ﻿分组,频道名称-维护,频道名称-源名,线路数,存活,失效,官方,最佳线路,ID,UID
 黑龙江,七台河新闻综合,七台河新闻综合,1,1,0,0,http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8,七台河新闻综合,55620052f2
-黑龙江,七台河民生社教,七台河民生社教,2,0,2,0,,七台河民生社教,a3fa5f8efc
+黑龙江,七台河民生社教,七台河民生社教,1,0,1,0,,七台河民生社教,926d76f221
+黑龙江,双鸭山综合,双鸭山综合,1,0,1,0,,双鸭山综合,ababb1a5e5
 黑龙江,哈尔滨娱乐,哈尔滨娱乐,3,1,2,0,http://stream.hrbtv.net/ylpd/sd/live.m3u8?zheild,哈尔滨娱乐,ee8d5656f2
 黑龙江,哈尔滨影视,哈尔滨影视,2,1,1,0,http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild,哈尔滨影视,2a1b69f24c
-黑龙江,哈尔滨新闻综合,哈尔滨新闻综合,3,1,2,0,http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild,哈尔滨新闻综合,35bdf906c2
+黑龙江,哈尔滨新闻综合,哈尔滨新闻综合,3,1,2,0,http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild,哈尔滨新闻综合,070932a310
 黑龙江,哈尔滨生活,哈尔滨生活,1,1,0,0,http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild,哈尔滨生活,2f3ad8dd81
 黑龙江,哈尔滨电影,Harbin Movie Channel,1,1,0,0,https://stream.hrbtv.net/yspd/playlist.m3u8,哈尔滨电影,3316d32349
 黑龙江,哈尔滨综合新闻,Harbin Comprehensive News Channel,1,1,0,0,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594,哈尔滨综合新闻,f14911f33f
