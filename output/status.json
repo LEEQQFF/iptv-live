@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T04:33:39+08:00",
+  "updated_at": "2026-12-12T05:44:21+08:00",
   "pipeline": "scripts/pipeline.py",
   "source_count": 58,
   "stats": {
-    "channels": 2046,
-    "streams": 37514,
-    "unique_urls": 37514,
-    "official_streams": 31287,
-    "alive_streams": 31905,
+    "channels": 2054,
+    "streams": 37626,
+    "unique_urls": 37626,
+    "official_streams": 31399,
+    "alive_streams": 32017,
     "source_count": 58,
     "dynamic_sources": 30,
     "manual_renamed": 0,
@@ -15,6 +15,10 @@
     "province_groups": 34
   },
   "source_health": {
+    "suxuang-ipv4": {
+      "status": "ok (1226条, https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u)",
+      "items": 1226
+    },
     "yuechan-live": {
       "status": "ok (96条, https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u)",
       "items": 96
@@ -23,17 +27,13 @@
       "status": "ok (1619条, https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u)",
       "items": 1619
     },
-    "suxuang-ipv4": {
-      "status": "ok (1226条, https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u)",
-      "items": 1226
-    },
     "iptv-org-cn": {
       "status": "ok (164条, https://iptv-org.github.io/iptv/countries/cn.m3u)",
       "items": 164
     },
-    "suxuang-ipv6": {
-      "status": "ok (862条, https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u)",
-      "items": 862
+    "yang1989-gather": {
+      "status": "ok (123条, https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u)",
+      "items": 123
     },
     "fanmingming-ipv6": {
       "status": "ok (82条, https://live.fanmingming.com/tv/m3u/ipv6.m3u)",
@@ -43,13 +43,9 @@
       "status": "fixed",
       "items": 10
     },
-    "hujingguang-chinaiptv": {
-      "status": "ok (0条, https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/grouped.m3u8)",
-      "items": 0
-    },
-    "yang1989-gather": {
-      "status": "ok (123条, https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u)",
-      "items": 123
+    "suxuang-ipv6": {
+      "status": "ok (862条, https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u)",
+      "items": 862
     },
     "imdazui-1300": {
       "status": "ok (1298条, https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/1300%E4%B8%AA%E7%9B%B4%E6%92%AD%E6%BA%90%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88%E3%80%90%E5%85%A8%E9%83%A84k%E8%80%81%E7%94%B5%E8%84%91%E5%88%AB%E7%94%A8%E3%80%91.m3u8)",
@@ -59,29 +55,37 @@
       "status": "failed",
       "items": 0
     },
+    "hujingguang-chinaiptv": {
+      "status": "ok (0条, https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/grouped.m3u8)",
+      "items": 0
+    },
+    "sparktv-bestfan-all": {
+      "status": "ok (608条, https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all_status.m3u8)",
+      "items": 608
+    },
     "sparktv-bestfan-province": {
       "status": "ok (338条, https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_province_status.m3u8)",
       "items": 338
-    },
-    "sparktv-bestfan-cctv": {
-      "status": "ok (259条, https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_cctv_status.m3u8)",
-      "items": 259
-    },
-    "sparktv-suxuang-ipv4": {
-      "status": "ok (1226条, https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u)",
-      "items": 1226
     },
     "sparktv-yang1989-gather": {
       "status": "ok (123条, https://raw.githubusercontent.com/yanG-1989/m3u/main/Gather.m3u)",
       "items": 123
     },
-    "sparktv-vbskycn-ipv4": {
-      "status": "ok (324条, https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u)",
-      "items": 324
+    "sparktv-suxuang-ipv4": {
+      "status": "ok (1226条, https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u)",
+      "items": 1226
+    },
+    "sparktv-bestfan-cctv": {
+      "status": "ok (259条, https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_cctv_status.m3u8)",
+      "items": 259
     },
     "sparktv-iptvorg-cn": {
       "status": "ok (525条, https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u)",
       "items": 525
+    },
+    "sparktv-vbskycn-ipv4": {
+      "status": "ok (324条, https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u)",
+      "items": 324
     },
     "sparktv-iptvorg-page": {
       "status": "ok (164条, https://iptv-org.github.io/iptv/countries/cn.m3u)",
@@ -92,12 +96,8 @@
       "items": 3
     },
     "builtin-channels-json": {
-      "status": "ok (37410条, 内置库)",
-      "items": 37410
-    },
-    "sparktv-bestfan-all": {
-      "status": "ok (608条, https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all_status.m3u8)",
-      "items": 608
+      "status": "ok (37514条, 内置库)",
+      "items": 37514
     },
     "sparktv-bestk": {
       "status": "ok (540条, https://raw.githubusercontent.com/bestK/iptv/main/iptv.m3u)",
@@ -119,6 +119,10 @@
       "status": "ok (324条, https://live.zbds.top/tv/iptv4.m3u)",
       "items": 324
     },
+    "snrtv-official": {
+      "status": "ok (10条, 官方动态)",
+      "items": 10
+    },
     "yangshipin-official": {
       "status": "ok (104条, 官方动态)",
       "items": 104
@@ -126,11 +130,7 @@
     "yuanzl77": {
       "status": "failed",
       "items": 0
-    },
-    "snrtv-official": {
-      "status": "failed: ConnectTimeout",
-      "items": 0
     }
   },
-  "elapsed_sec": 218.4
+  "elapsed_sec": 66.6
 }
