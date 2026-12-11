@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-12T06:48:42+08:00",
+ "updated": "2026-12-12T07:53:46+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
@@ -55,6 +55,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-07T05:49:27+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.194.151:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": true,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
@@ -334,6 +346,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://101.66.194.151:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": true,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://101.66.194.151:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": true,
    "items": 1,
@@ -371,7 +395,7 @@
   },
   {
    "url": "http://101.66.194.188:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "enabled": true,
+   "enabled": false,
    "items": 1,
    "from_repo": "best-fan/iptv-sources",
    "from_file": "cn_all.m3u8",
@@ -383,7 +407,7 @@
   },
   {
    "url": "http://101.66.194.188:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "enabled": true,
+   "enabled": false,
    "items": 1,
    "from_repo": "best-fan/iptv-sources",
    "from_file": "cn_all.m3u8",
@@ -874,6 +898,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://101.66.194.75:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://101.66.194.75:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": false,
    "items": 1,
@@ -895,6 +931,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-07T05:49:27+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.194.75:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
@@ -931,6 +979,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-07T05:49:27+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.194.75:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
@@ -1066,6 +1126,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://101.66.194.75:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://101.66.194.75:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": false,
    "items": 1,
@@ -1147,6 +1219,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-07T05:49:27+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.195.54:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
@@ -1978,6 +2062,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://101.66.198.48:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://101.66.198.48:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": false,
    "items": 1,
@@ -1999,6 +2095,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-10T05:57:52+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.198.48:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
@@ -2047,6 +2155,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-07T05:49:27+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.198.48:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
@@ -2194,6 +2314,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://101.66.198.68:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://101.66.198.68:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": false,
    "items": 1,
@@ -2203,6 +2335,30 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-07T05:49:27+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.198.68:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.198.68:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
@@ -2299,6 +2455,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-10T05:57:52+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.198.68:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
@@ -2842,6 +3010,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://101.66.199.201:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://101.66.199.201:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": false,
    "items": 1,
@@ -2911,6 +3091,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-07T05:49:27+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.199.201:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
@@ -3262,6 +3454,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://101.66.199.46:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://101.66.199.46:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": false,
    "items": 1,
@@ -3271,6 +3475,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-10T05:57:52+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.199.46:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
@@ -3334,6 +3550,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://101.66.199.46:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://101.66.199.46:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": false,
    "items": 1,
@@ -3343,6 +3571,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-09T07:04:14+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://101.66.199.46:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-12T07:53:46+08:00",
    "fail_count": 0
   },
   {
