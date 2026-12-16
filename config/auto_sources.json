@@ -1,36 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-12-16T11:46:19+08:00",
+ "updated": "2026-12-16T12:29:50+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
   "iptv-org/iptv",
   "yuanzl77/IPTV",
-  "Guovin/iptv-api",
-  "YueChan/Live",
-  "suxuang/myIPTV",
-  "imDazui/Tvlist-awesome-m3u-m3u8",
-  "hujingguang/ChinaIPTV",
-  "YanG-1989/m3u",
-  "best-fan/iptv-sources",
-  "ssili126/tv",
-  "bestK/iptv",
   "iptv-org/awesome-iptv",
   "iptv-org/epg",
   "iptv-org/database",
   "iptv-org/api",
   "yuanzl77/IPTV.git",
-  "zhimin-dev/iptv-checker",
-  "Cigaras/IPTV.bundle",
-  "EvilCult/iptv-m3u-maker",
-  "BellezaEmporium/IPTV_Exception",
-  "best-fan/iptv-sources.svg",
-  "kaige-cai/live",
-  "BurningC4/Chinese-IPTV",
-  "iptv-org/epg.git",
-  "EvilCult/iptv-m3u-maker.git",
-  "EvilCult/iptv-m3u-player",
-  "SoPudge/kodi_iptv_epg"
+  "zhimin-dev/iptv-checker"
  ],
  "entries": [
   {
@@ -5955,6 +5936,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://183.11.239.36:808/hls/18/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "vbskycn/iptv",
+   "from_file": "tv/iptv4.m3u",
+   "direct": false,
+   "name": "EXTM3U x-tvg-url=\"http://epg.51zmt.top:8000/e.xml\"",
+   "origin_name": "EXTM3U x-tvg-url=\"http://epg.51zmt.top:8000/e.xml\"",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0",
    "enabled": false,
    "items": 1,
@@ -6792,6 +6785,90 @@
    "fail_count": 0
   },
   {
+   "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8",
    "enabled": false,
    "items": 1,
@@ -6822,6 +6899,54 @@
    "direct": false,
    "name": "",
    "last_ok": "2026-11-27T04:28:24+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://gmxw.7766.org:808/hls/169/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "vbskycn/iptv",
+   "from_file": "tv/iptv4.m3u",
+   "direct": false,
+   "name": "EXTM3U x-tvg-url=\"http://epg.51zmt.top:8000/e.xml\"",
+   "origin_name": "EXTM3U x-tvg-url=\"http://epg.51zmt.top:8000/e.xml\"",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://gmxw.7766.org:808/hls/91/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "vbskycn/iptv",
+   "from_file": "tv/iptv4.m3u",
+   "direct": false,
+   "name": "EXTM3U x-tvg-url=\"http://epg.51zmt.top:8000/e.xml\"",
+   "origin_name": "EXTM3U x-tvg-url=\"http://epg.51zmt.top:8000/e.xml\"",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://gmxw.7766.org:808/hls/93/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "vbskycn/iptv",
+   "from_file": "tv/iptv4.m3u",
+   "direct": false,
+   "name": "EXTM3U x-tvg-url=\"http://epg.51zmt.top:8000/e.xml\"",
+   "origin_name": "EXTM3U x-tvg-url=\"http://epg.51zmt.top:8000/e.xml\"",
+   "last_ok": "2026-12-16T12:29:50+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://gmxw.7766.org:808/hls/96/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "vbskycn/iptv",
+   "from_file": "tv/iptv4.m3u",
+   "direct": false,
+   "name": "EXTM3U x-tvg-url=\"http://epg.51zmt.top:8000/e.xml\"",
+   "origin_name": "EXTM3U x-tvg-url=\"http://epg.51zmt.top:8000/e.xml\"",
+   "last_ok": "2026-12-16T12:29:50+08:00",
    "fail_count": 0
   }
  ]
