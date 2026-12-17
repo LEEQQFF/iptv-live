@@ -116,7 +116,7 @@ https://outlivecloud-cdn.ysp.cctv.cn/B39F18A81C1CDB11C12EFA1718306F11FE8EC9CBD42
 #EXTINF:-1 tvg-id="cctv11" tvg-name="CCTV-11" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV11.png" group-title="央视",CCTV-11
 https://outlivecloud-cdn.ysp.cctv.cn/8DE16D64C2E8A08B61AA8DD95415DBEDDB308BD1581C5A646DD7D0FEE1C61B94F5460209D359F8F1B8E0F3CC10B392468FD24AF8E5BA79262F2E0C45091FC96593ECCA09D721C6DE8684DD2A74915EBA35831BD3EAA56BD541CE34FF3D677E4250A845589B5EECDF12C85CA765CAFF124037EED6EE4B51F8600E4D3C25552F2EDD934D889E63D534356894278189EB6A87327FDDA7267B3DBE6D70D9000BC57C/2027248703_dlna.m3u8?from=player&svrtime=1797457417&pid=600001806&cdn=5401
 #EXTINF:-1 tvg-id="cctv11" tvg-name="CCTV-11" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV11.png" group-title="央视",CCTV-11
-https://outlivecloud-cdn.ysp.cctv.cn/B9788A5B8C1C849A0B3E42D3B6B4A1FF513C37DED45990361FC8A19199740EB9766C319905C89FB19AD06C806B96C4B00384FDDDBB9A44CAD6119211550712A5D722A2EA4366113E21D4110F9450D873FE6E8E0B76B5646791D3A685C38D68BA886B63E25593CE0E9FAE781F38ACAF093A206C71ECE01FE6158900A815B64FF0473D0B8427DC2A9FB7EA7114106C718A9C0139CF6701CBD7DF30A71577361CF2/2027248703_dlna.m3u8?from=player&svrtime=1796005967&pid=600001806&cdn=5401
+https://outlivecloud-cdn.ysp.cctv.cn/ED4139D19099A85D3A18C4686E751576C15AF028A553334103C893CAE9EC6D10DE094AE4B45E23CA8F1C78F3EA9ECD20E3408C4C840ECE48AADA51E2639D5D2FC2D0FBE24C7EFE25EFCF44B3FAB3F7BA50C3E9DDE9F7629A8DDD9B69E1BD24A7A794DC6C3E3903ED751E5E6BBC918128A86D7C3E0B4AD83D5BCC19D59358AB2D52A57B1B4E2D1A1FC5751E14EF7C62156031E6A4BF704CB1440725CB6429BE37/2027248703_dlna.m3u8?from=player&svrtime=1797530691&pid=600001806&cdn=5401
 #EXTINF:-1 tvg-id="cctv12" tvg-name="CCTV-12" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV12.png" group-title="央视",CCTV-12
 https://outlivecloud-cdn.ysp.cctv.cn/3EADE25CDE251512A2CBD34584D77EBB02D6FEACEA5B137BA79C690C407517F3B9C9A090FA172892B3F6D45B8CCBDF41D22D9C4D7AE0A6802622FAA2AA1F4A69C773A96A0A43311B0873E14C6AFF38A9E69D628B5AA0425F609227AA3070208C3E0E0D0718F5DE7A8DE6160B170948B466A7EA986B0A6F44474AE4D238BDF10541BF4B754BF639E1DB50437810D64DD4AE3C48E8E3E0C2E0EE642C8339E66A4F/2027248803_dlna.m3u8?from=player&svrtime=1797331521&pid=600001807&cdn=5401
 #EXTINF:-1 tvg-id="cctv12" tvg-name="CCTV-12" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV12.png" group-title="央视",CCTV-12
@@ -1153,7 +1153,7 @@ https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 http://r.jdshipin.com/snhya
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/广州综合.png" group-title="广东",广州综合
 http://r.jdshipin.com/iR6Gq
-#EXTINF:-1 tvg-id="潮州公共" tvg-name="潮州公共" tvg-logo="https://i.imgur.com/8YIrgB7.png" group-title="广东",潮州公共
+#EXTINF:-1 tvg-id="潮州公共" tvg-name="潮州公共" tvg-logo="https://www.helloimg.com/i/2024/10/10/6707defb7b984.png" group-title="广东",潮州公共
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="龙门飞甲" tvg-name="龙门飞甲" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电影.png" group-title="广东",龙门飞甲
 http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8
@@ -1451,7 +1451,7 @@ https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EU
 https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-1000-1_live.m3u8
 #EXTINF:-1 tvg-id="德国之声" tvg-name="德国之声" tvg-logo="https://live.fanmingming.com/tv/DW.png" group-title="网络",德国之声
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
-#EXTINF:-1 tvg-id="探索" tvg-name="探索" tvg-logo="https://i.imgur.com/2FJfPDx.png" group-title="网络",探索
+#EXTINF:-1 tvg-id="探索" tvg-name="探索频道" tvg-logo="https://i.imgur.com/2FJfPDx.png" group-title="网络",探索频道
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="文化精品" tvg-name="文化精品" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/文化精品.png" group-title="网络",文化精品
 http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
