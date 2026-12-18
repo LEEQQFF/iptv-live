@@ -96,7 +96,7 @@
 网络,France 24,France 24,1,0,1,0,,france24,ae527085cb
 网络,france24,france24 FHD,3,2,1,0,http://static.france24.com:80/live/F24_FR_HI_HLS/live_tv.m3u8,france24,8dc0b9bf55
 网络,GB News,GB News,1,0,1,0,,gbnews,b73aa5d1fa
-网络,GOOD TV,GOOD TV真理台,2,0,2,0,,goodtv,fc7c118601
+网络,GOOD TV,GOOD TV,2,0,2,0,,goodtv,fc7c118601
 网络,HBO SIG,HBO SIG,1,0,1,0,,hbosig,e9cf3d800f
 网络,HOME4K,HOME4K,1,0,1,0,,home4k,d7af1b9521
 网络,IHOT爱世界,IHOT爱世界,2,0,2,0,,ihot爱世界,05650df264
@@ -601,7 +601,7 @@
 网络,挨饿德1「其他」,挨饿德•1「其他」,1,0,1,0,,挨饿德1「其他」,c802a306e1
 网络,挨饿德2「其他」,挨饿德•2「其他」,1,0,1,0,,挨饿德2「其他」,9d234ff410
 网络,探索频道,CND Film Discovery Channel (576p),1,0,1,0,,探索,0d984df5b2
-网络,探索,探索频道,1,1,0,0,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub,探索,2026058f91
+网络,探索,探索,1,1,0,0,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub,探索,2026058f91
 网络,搜狐剧场,搜狐剧场,1,0,1,0,,搜狐剧场,9850e9cb47
 网络,收藏天下,收藏天下,1,0,1,0,,收藏天下,7a545522f7
 网络,教育1台,教育1台HD,3,0,3,0,,教育1台,15ad2f6307
