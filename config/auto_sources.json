@@ -1,17 +1,36 @@
 {
  "schema": 1,
- "updated": "2026-12-20T05:15:44+08:00",
+ "updated": "2026-12-20T05:54:58+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
   "iptv-org/iptv",
   "yuanzl77/IPTV",
+  "Guovin/iptv-api",
+  "YueChan/Live",
+  "suxuang/myIPTV",
+  "imDazui/Tvlist-awesome-m3u-m3u8",
+  "hujingguang/ChinaIPTV",
+  "YanG-1989/m3u",
+  "best-fan/iptv-sources",
+  "ssili126/tv",
+  "bestK/iptv",
   "iptv-org/awesome-iptv",
   "iptv-org/epg",
   "iptv-org/database",
   "iptv-org/api",
   "yuanzl77/IPTV.git",
-  "zhimin-dev/iptv-checker"
+  "zhimin-dev/iptv-checker",
+  "Cigaras/IPTV.bundle",
+  "EvilCult/iptv-m3u-maker",
+  "BellezaEmporium/IPTV_Exception",
+  "best-fan/iptv-sources.svg",
+  "kaige-cai/live",
+  "BurningC4/Chinese-IPTV",
+  "iptv-org/epg.git",
+  "EvilCult/iptv-m3u-maker.git",
+  "EvilCult/iptv-m3u-player",
+  "SoPudge/kodi_iptv_epg"
  ],
  "entries": [
   {
@@ -4959,6 +4978,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://107.150.60.122/live/cctv4ka.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-20T05:54:58+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://107.150.60.122/live/cctv5hd.m3u8",
    "enabled": false,
    "items": 1,
@@ -5256,6 +5287,18 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-03T05:58:06+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://107.150.60.122/live/scws4k.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "best-fan/iptv-sources",
+   "from_file": "cn_all.m3u8",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-20T05:54:58+08:00",
    "fail_count": 0
   },
   {
