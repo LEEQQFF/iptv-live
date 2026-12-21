@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:06:26+08:00",
+ "updated": "2026-12-21T21:09:09+08:00",
  "mode": "full",
  "repos": [
   "vbskycn/iptv",
@@ -34,7 +34,7 @@
   "EvilCult/iptv-m3u-player",
   "SoPudge/kodi_iptv_epg"
  ],
- "candidates": 10796,
+ "candidates": 10797,
  "stream_candidates": 0,
  "validated": 100,
  "valid": 0,
