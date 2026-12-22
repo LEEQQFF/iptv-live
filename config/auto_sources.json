@@ -1,36 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-12-22T23:47:45+08:00",
+ "updated": "2026-12-23T00:33:56+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
   "iptv-org/iptv",
   "yuanzl77/IPTV",
-  "Guovin/iptv-api",
-  "YueChan/Live",
-  "suxuang/myIPTV",
-  "imDazui/Tvlist-awesome-m3u-m3u8",
-  "hujingguang/ChinaIPTV",
-  "YanG-1989/m3u",
-  "best-fan/iptv-sources",
-  "ssili126/tv",
-  "bestK/iptv",
   "iptv-org/awesome-iptv",
   "iptv-org/epg",
   "iptv-org/database",
   "iptv-org/api",
   "yuanzl77/IPTV.git",
-  "zhimin-dev/iptv-checker",
-  "Cigaras/IPTV.bundle",
-  "EvilCult/iptv-m3u-maker",
-  "BellezaEmporium/IPTV_Exception",
-  "best-fan/iptv-sources.svg",
-  "kaige-cai/live",
-  "BurningC4/Chinese-IPTV",
-  "iptv-org/epg.git",
-  "EvilCult/iptv-m3u-maker.git",
-  "EvilCult/iptv-m3u-player",
-  "SoPudge/kodi_iptv_epg"
+  "zhimin-dev/iptv-checker"
  ],
  "entries": [
   {
@@ -7332,6 +7313,42 @@
    "fail_count": 0
   },
   {
+   "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-23T00:33:56+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-23T00:33:56+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-23T00:33:56+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_world_hd/index.m3u8",
    "enabled": false,
    "items": 1,
@@ -7344,6 +7361,18 @@
    "fail_count": 0
   },
   {
+   "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-23T00:33:56+08:00",
+   "fail_count": 0
+  },
+  {
    "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8",
    "enabled": false,
    "items": 1,
@@ -7353,6 +7382,42 @@
    "name": "EXTM3U",
    "origin_name": "EXTM3U",
    "last_ok": "2026-12-21T19:12:35+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-23T00:33:56+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-23T00:33:56+08:00",
+   "fail_count": 0
+  },
+  {
+   "url": "http://edge02.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8",
+   "enabled": false,
+   "items": 1,
+   "from_repo": "iptv-org/iptv",
+   "from_file": "streams/ae.m3u",
+   "direct": false,
+   "name": "EXTM3U",
+   "origin_name": "EXTM3U",
+   "last_ok": "2026-12-23T00:33:56+08:00",
    "fail_count": 0
   },
   {
