@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-27T10:39:02+08:00",
+ "updated": "2026-12-27T17:29:19+08:00",
  "repos": [
   "vbskycn/iptv",
   "fanmingming/live",
@@ -21,10 +21,16 @@
   "iptv-org/api",
   "yuanzl77/IPTV.git",
   "zhimin-dev/iptv-checker",
+  "Cigaras/IPTV.bundle",
+  "EvilCult/iptv-m3u-maker",
+  "BellezaEmporium/IPTV_Exception",
   "best-fan/iptv-sources.svg",
   "kaige-cai/live",
   "BurningC4/Chinese-IPTV",
-  "iptv-org/epg.git"
+  "iptv-org/epg.git",
+  "EvilCult/iptv-m3u-maker.git",
+  "EvilCult/iptv-m3u-player",
+  "SoPudge/kodi_iptv_epg"
  ],
  "entries": [
   {
