@@ -43,7 +43,7 @@
 网络,2023年春晚,2023年春晚,1,0,1,0,,2023年春晚,0734dc40f2
 网络,2024年春晚,2024年春晚,1,1,0,0,https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8,2024年春晚,53931924f3
 网络,2025年春晚,2025年春晚,2,0,2,0,,2025年春晚,f58b54aba0
-网络,2026-12-29 12:06:56,2026-12-29 12:06:56,1,0,1,0,,2026122912:06:56,245b5a2e87
+网络,2026-12-30 00:08:10,2026-12-30 00:08:10,1,0,1,0,,2026123000:08:10,221161ad58
 网络,28AI智慧赛马,28 AI 智慧賽馬,1,0,1,0,,28ai智慧赛马,3d480d858e
 网络,4K花园,4K花园,2,0,2,0,,4k花园,107548755d
 网络,ABC,ABC Australia HD,1,0,1,0,,abc,c42ab24c3a
@@ -94,7 +94,7 @@
 网络,FIFA+,FIFA+,2,0,2,0,,fifa,96f0c967e6
 网络,FOX,Fox LiveNow,5,1,4,0,http://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8,fox,d9362375fd
 网络,France 24,France 24,1,0,1,0,,france24,ae527085cb
-网络,france24,france24 FHD,3,2,1,0,http://static.france24.com:80/live/F24_FR_HI_HLS/live_tv.m3u8,france24,8dc0b9bf55
+网络,france24,france24 FHD,3,2,1,0,http://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8,france24,8dc0b9bf55
 网络,GB News,GB News,1,0,1,0,,gbnews,b73aa5d1fa
 网络,GOOD TV真理台,GOOD TV CH2 真理台 (720p),1,0,1,0,,goodtv真理台,af677a48bb
 网络,GOOD TV综合台,GOOD TV CH1 綜合台 (720p) [Not 24/7],1,0,1,0,,goodtv综合台,bd7c9abd79
@@ -294,7 +294,7 @@
 网络,今日俄罗斯,RT DE,14,3,11,0,http://221.120.140.115:8000/play/a01f,今日俄罗斯,57e4df29f3
 网络,今日俄罗斯新闻,RT News,1,0,1,0,,今日俄罗斯新闻,063a514f2b
 网络,今日俄罗斯法语,RT Français,1,1,0,0,https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8,今日俄罗斯法语,031f570dbc
-网络,今日俄罗斯纪录,RT Documentary,2,2,0,0,https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8,今日俄罗斯纪录,c833cc7ba7
+网络,今日俄罗斯纪录,RT Documentary,2,2,0,0,https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8,今日俄罗斯纪录,c833cc7ba7
 网络,今日俄罗斯西班牙语,RT Español,1,1,0,0,https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8,今日俄罗斯西班牙语,6de2afbca5
 网络,今日俄罗斯阿拉伯语,RT Arabic,1,1,0,0,https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8,今日俄罗斯阿拉伯语,b5527ad93e
 网络,仙剑奇侠传,仙剑奇侠传,3,0,3,0,,仙剑奇侠传,c759670177
@@ -557,7 +557,7 @@
 网络,天才GO,Genius Go Go Go,1,0,1,0,,天才go,de70ccbedc
 网络,天映,天映频道(粵),1,0,1,0,,天映,e5a74bf5eb
 网络,天映经典,天映经典,3,0,3,0,,天映经典,261be3d071
-网络,天空新闻,Sky News,6,3,3,0,https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8,天空新闻,c96eae4d20
+网络,天空新闻,Sky News,6,3,3,0,https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8,天空新闻,c96eae4d20
 网络,天龙八部,天龙八部,7,0,7,0,,天龙八部,89ccd4989c
 网络,女式时尚,CCTV女式时尚,1,0,1,0,,女式时尚,81a6cdd1bc
 网络,女时尚,CCTV女时尚,1,0,1,0,,女时尚,8fb8c83fc0
@@ -588,7 +588,7 @@
 网络,康熙王朝,康熙王朝,2,0,2,0,,康熙王朝,f527dcda5d
 网络,延禧攻略,延禧攻略,2,0,2,0,,延禧攻略,caff212f97
 网络,弈坛春秋,弈坛春秋 (576p),1,0,1,0,,弈坛春秋,2aa7763cf2
-网络,彭博,Bloomberg Originals,3,2,1,0,https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-700-1_live.m3u8,彭博,4593ca3da3
+网络,彭博,Bloomberg Originals,3,2,1,0,https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-1000-1_live.m3u8,彭博,4593ca3da3
 网络,彭博亚洲,Bloomberg Asia,1,0,1,0,,彭博亚洲,831a019d68
 网络,德国之声,DW,3,1,2,0,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8,德国之声,9b65dc5b70
 网络,快乐垂钓,快乐垂钓,5,0,5,0,,快乐垂钓,c66bb9df61
@@ -816,7 +816,7 @@
 网络,金庸武侠,金庸武侠,2,0,2,0,,金庸武侠,d036d6e60a
 网络,金枝欲孽,金枝欲孽,2,0,2,0,,金枝欲孽,07409de7fc
 网络,金牌综艺,金牌综艺,2,0,2,0,,金牌综艺,91a3b5fb1f
-网络,金鹰卡通,金鹰卡通,58,6,52,0,http://101.66.198.154:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0,金鹰卡通,7c8746f549
+网络,金鹰卡通,金鹰卡通,58,6,52,0,http://101.66.198.104:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0,金鹰卡通,7c8746f549
 网络,金鹰纪实,金鹰纪实,13,0,13,0,,金鹰纪实,3a87077b06
 网络,鉴证实录,鉴证实录,2,0,2,0,,鉴证实录,08320a171f
 网络,铁齿铜牙纪晓岚,铁齿铜牙纪晓岚,2,0,2,0,,铁齿铜牙纪晓岚,dc26b0d6ae
