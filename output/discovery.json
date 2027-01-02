@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:00:01+08:00",
+ "updated": "2027-01-02T11:20:22+08:00",
  "mode": "full",
  "repos": [
   "vbskycn/iptv",
@@ -37,7 +37,7 @@
  "candidates": 10760,
  "stream_candidates": 0,
  "validated": 100,
- "valid": 1,
+ "valid": 0,
  "repaired": [],
  "fail_samples": [
   {
